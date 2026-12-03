@@ -2750,3 +2750,13 @@ aae365,2026-11-27T12:00:00,SM-A366B,test_android_wallet_history_response_time,pa
 617b80-n261202,2026-12-02T06:45:08,moto_g55_5G,test_android_resource_net[rx],passed,net_mb,MB,0.778,0.778,0.778,0.778,1,1,0.778
 617b80-n261202,2026-12-02T06:45:08,moto_g55_5G,test_android_resource_net[tx],passed,net_mb,MB,0.285,0.285,0.285,0.285,1,1,0.285
 617b80-n261202,2026-12-02T06:45:08,moto_g55_5G,test_android_resource_power[app],passed,power_mah,mAh,12.8,12.8,12.8,12.8,1,1,12.8
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_settings_response_time,passed,response_time,s,0.5,1.32,1.11,1.31,4,4,"1.305,1.32,0.5,1.315"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_messages_response_time,passed,response_time,s,0.058,0.075,0.068,0.07,3,4,"0.058,0.07,0.075"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_market_response_time,passed,response_time,s,0.457,0.484,0.471,0.472,4,4,"0.484,0.469,0.457,0.476"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_communities_response_time,passed,response_time,s,0.465,0.489,0.475,0.474,4,4,"0.489,0.465,0.474,0.474"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_wallet_send_response_time,passed,response_time,s,0.511,0.557,0.535,0.536,4,4,"0.533,0.511,0.539,0.557"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_wallet_swap_response_time,passed,response_time,s,0.518,0.561,0.541,0.542,4,4,"0.547,0.561,0.518,0.538"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_wallet_buy_response_time,passed,response_time,s,0.053,0.083,0.071,0.075,4,4,"0.053,0.083,0.083,0.066"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_wallet_assets_response_time,passed,response_time,s,0.087,0.109,0.096,0.095,4,4,"0.091,0.087,0.098,0.109"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_wallet_collectibles_response_time,passed,response_time,s,0.063,0.073,0.069,0.071,4,4,"0.063,0.071,0.071,0.073"
+91c55b,2026-12-02T12:00:00,SM-A366B,test_android_wallet_history_response_time,passed,response_time,s,0.067,0.082,0.073,0.072,4,4,"0.082,0.073,0.071,0.067"
