@@ -12,4 +12,4 @@ Interactive dashboard: [docs/desktop/](https://status-im.github.io/status-app-be
 
 Windows e2e benchmark runner.
 
-**Host:** WINDOWS-NODE-01 · **Windows:** Windows Server 2022 Standard 21H2 · **OS build:** 20348.1487 · **CPU:** AMD Ryzen 7 PRO 8700GE w/ Radeon 780M Graphics · **RAM:** 63 GB
+**Host:** runnervmadfh8 · **Windows:** Windows Server 2025 Datacenter 24H2 · **OS build:** 26100.33828 · **CPU:** INTEL(R) XEON(R) PLATINUM 8573C · **RAM:** 16 GB
