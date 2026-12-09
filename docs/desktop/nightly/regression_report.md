@@ -1,72 +1,85 @@
 # Desktop benchmark flags
 
-Generated: 2026-12-08 01:40
+Generated: 2026-12-09 01:43
 
-**Total flags:** 53
+**Total flags:** 65
 
 ## Regression
 
-_No violations._
+| Test | Variant | Value | Commit | Date | Detail | Ticket |
+|------|---------|-------|--------|------|--------|--------|
+| test_community_general_gif_delivered_time | default | 18.913s | `3f0297b` | 2026-12-09 01:43 | 3 consecutive builds each >=15% above previous (3.265s -> 18.913s) | — |
+| test_community_general_gif_sent_time | default | 13.249s | `3f0297b` | 2026-12-09 01:43 | 3 consecutive builds each >=15% above previous (1.325s -> 13.249s) | — |
+| test_community_general_plain_text_sent_time | default | 6.158s | `3f0297b` | 2026-12-09 01:43 | 3 consecutive builds each >=15% above previous (0.907s -> 6.158s) | — |
+| test_community_general_gif_visible_time | default | 5.051s | `3f0297b` | 2026-12-09 01:43 | 3 consecutive builds each >=15% above previous (0.545s -> 5.051s) | — |
 
 ## Slow builds
 
 | Test | Variant | Value | Commit | Date | Detail | Ticket |
 |------|---------|-------|--------|------|--------|--------|
-| test_community_general_gif_visible_time | default | 3.897s | `db28946` | 2026-12-08 01:39 | Latest value 3.897s exceeds 1.0s slow threshold | — |
-| test_direct_chat_gif_sent_time | default | 3.652s | `db28946` | 2026-12-08 01:39 | Latest value 3.652s exceeds 1.0s slow threshold | — |
-| test_wallet_first_open_time_fresh | fresh_user | 3.046s | `db28946` | 2026-12-08 01:39 | Latest value 3.046s exceeds 1.0s slow threshold | — |
-| test_direct_chat_burst_visible_time | default | 2.789s | `db28946` | 2026-12-08 01:39 | Latest value 2.789s exceeds 1.0s slow threshold | — |
-| test_group_chat_gif_sent_time | default | 2.543s | `db28946` | 2026-12-08 01:39 | Latest value 2.543s exceeds 1.0s slow threshold | — |
-| test_direct_chat_plain_text_visible_time | default | 2.455s | `db28946` | 2026-12-08 01:39 | Latest value 2.455s exceeds 1.0s slow threshold | — |
-| test_direct_chat_gif_visible_time | default | 2.363s | `db28946` | 2026-12-08 01:39 | Latest value 2.363s exceeds 1.0s slow threshold | — |
-| test_wallet_collectibles_tab_time_wallet_load_alex | wallet_load_alex_user | 1.894s | `db28946` | 2026-12-08 01:39 | Latest value 1.894s exceeds 1.0s slow threshold | — |
-| test_community_general_plain_text_visible_time | default | 1.768s | `db28946` | 2026-12-08 01:39 | Latest value 1.768s exceeds 1.0s slow threshold | — |
-| test_wallet_assets_tab_time_wallet_load_alex | wallet_load_alex_user | 1.764s | `db28946` | 2026-12-08 01:39 | Latest value 1.764s exceeds 1.0s slow threshold | — |
-| test_wallet_assets_tab_time_wallet_load | wallet_load_user | 1.222s | `db28946` | 2026-12-08 01:39 | Latest value 1.222s exceeds 1.0s slow threshold | — |
-| test_wallet_add_account_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.221s | `db28946` | 2026-12-08 01:39 | Latest value 1.221s exceeds 1.0s slow threshold | — |
-| test_group_chat_plain_text_visible_time | default | 1.184s | `db28946` | 2026-12-08 01:39 | Latest value 1.184s exceeds 1.0s slow threshold | — |
-| test_group_chat_burst_visible_time | default | 1.176s | `db28946` | 2026-12-08 01:39 | Latest value 1.176s exceeds 1.0s slow threshold | — |
-| test_wallet_swap_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.097s | `db28946` | 2026-12-08 01:39 | Latest value 1.097s exceeds 1.0s slow threshold | — |
-| test_wallet_assets_tab_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.077s | `db28946` | 2026-12-08 01:39 | Latest value 1.077s exceeds 1.0s slow threshold | — |
-| test_group_chat_gif_visible_time | default | 1.023s | `db28946` | 2026-12-08 01:39 | Latest value 1.023s exceeds 1.0s slow threshold | — |
+| test_group_chat_gif_sent_time | default | 4.041s | `3f0297b` | 2026-12-09 01:43 | Latest value 4.041s exceeds 1.0s slow threshold | — |
+| test_group_chat_burst_visible_time | default | 3.198s | `3f0297b` | 2026-12-09 01:43 | Latest value 3.198s exceeds 1.0s slow threshold | — |
+| test_community_general_plain_text_visible_time | default | 2.965s | `3f0297b` | 2026-12-09 01:43 | Latest value 2.965s exceeds 1.0s slow threshold | — |
+| test_group_chat_gif_visible_time | default | 2.831s | `3f0297b` | 2026-12-09 01:43 | Latest value 2.831s exceeds 1.0s slow threshold | — |
+| test_direct_chat_plain_text_visible_time | default | 2.818s | `3f0297b` | 2026-12-09 01:43 | Latest value 2.818s exceeds 1.0s slow threshold | — |
+| test_wallet_assets_tab_time_wallet_load_alex | wallet_load_alex_user | 2.570s | `3f0297b` | 2026-12-09 01:43 | Latest value 2.570s exceeds 1.0s slow threshold | — |
+| test_direct_chat_gif_visible_time | default | 2.379s | `3f0297b` | 2026-12-09 01:43 | Latest value 2.379s exceeds 1.0s slow threshold | — |
+| test_group_chat_plain_text_visible_time | default | 2.284s | `3f0297b` | 2026-12-09 01:43 | Latest value 2.284s exceeds 1.0s slow threshold | — |
+| test_wallet_assets_tab_first_open_time_wallet_load_alex | wallet_load_alex_user | 2.035s | `3f0297b` | 2026-12-09 01:43 | Latest value 2.035s exceeds 1.0s slow threshold | — |
+| test_wallet_collectibles_tab_time_wallet_load_alex | wallet_load_alex_user | 1.815s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.815s exceeds 1.0s slow threshold | — |
+| test_wallet_assets_tab_time_wallet_load | wallet_load_user | 1.729s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.729s exceeds 1.0s slow threshold | — |
+| test_wallet_account_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.690s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.690s exceeds 1.0s slow threshold | — |
+| test_wallet_first_open_time_fresh | fresh_user | 1.685s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.685s exceeds 1.0s slow threshold | — |
+| test_wallet_add_account_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.679s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.679s exceeds 1.0s slow threshold | — |
+| test_wallet_swap_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.314s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.314s exceeds 1.0s slow threshold | — |
+| test_wallet_activity_tab_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.120s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.120s exceeds 1.0s slow threshold | — |
+| test_wallet_add_account_time_wallet_load_alex | wallet_load_alex_user | 1.118s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.118s exceeds 1.0s slow threshold | — |
+| test_wallet_collectibles_tab_time_wallet_load | wallet_load_user | 1.100s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.100s exceeds 1.0s slow threshold | — |
+| test_wallet_collectibles_tab_first_open_time_fresh | fresh_user | 1.099s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.099s exceeds 1.0s slow threshold | [#21732](https://github.com/status-im/status-app/issues/21732) |
+| test_wallet_receive_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.046s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.046s exceeds 1.0s slow threshold | — |
+| test_wallet_send_time_wallet_load_alex | wallet_load_alex_user | 1.026s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.026s exceeds 1.0s slow threshold | — |
+| test_wallet_activity_tab_first_open_time_fresh | fresh_user | 1.019s | `3f0297b` | 2026-12-09 01:43 | Latest value 1.019s exceeds 1.0s slow threshold | — |
 
 ## Backlog candidates
 
 | Test | Variant | Value | Commit | Date | Detail | Ticket |
 |------|---------|-------|--------|------|--------|--------|
-| test_community_general_album_delivered_time | default | 20.604s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_album_sent_time | default | 16.061s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_burst_delivered_time | default | 15.296s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_gif_delivered_time | default | 15.079s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_gif_sent_time | default | 10.205s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_burst_sent_time | default | 8.669s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_plain_text_delivered_time | default | 8.504s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_album_visible_time | default | 7.077s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_burst_delivered_time | default | 6.592s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_album_delivered_time | default | 6.363s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_album_sent_time | default | 5.263s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_plain_text_sent_time | default | 4.924s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 3 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_gif_delivered_time | default | 4.863s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_burst_sent_time | default | 4.660s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_album_delivered_time | default | 4.300s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_album_visible_time | default | 4.115s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_community_general_burst_visible_time | default | 4.074s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_plain_text_delivered_time | default | 3.946s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_album_sent_time | default | 3.686s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_status_community_first_open_loading_time_member | user_data0-user_account0 | 3.433s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_direct_chat_plain_text_sent_time | default | 3.186s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_gif_delivered_time | default | 2.969s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_burst_delivered_time | default | 2.921s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_status_community_second_open_loading_time_member | user_data0-user_account0 | 2.607s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_send_first_open_time_wallet_load_alex | wallet_load_alex_user | 2.547s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_collectibles_tab_first_open_time_wallet_load_alex | wallet_load_alex_user | 2.487s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 3 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_first_open_time_wallet_load | wallet_load_user | 2.436s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_plain_text_delivered_time | default | 2.433s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_album_visible_time | default | 2.172s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_send_first_open_time_wallet_load | wallet_load_user | 2.148s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_burst_sent_time | default | 2.143s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_group_chat_plain_text_sent_time | default | 2.056s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 4 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_collectibles_tab_first_open_time_wallet_load | wallet_load_user | 2.044s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_send_first_open_time_fresh | fresh_user | 2.035s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.676s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 4 of last 5 builds -- consider a backlog ticket | — |
-| test_wallet_assets_tab_first_open_time_fresh | fresh_user | 0.442s | `db28946` | 2026-12-08 01:39 | Slow (>1.0s) in 4 of last 5 builds -- consider a backlog ticket | [#21694](https://github.com/status-im/status-app/issues/21694) |
+| test_community_general_album_delivered_time | default | 25.067s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_album_sent_time | default | 19.265s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_gif_delivered_time | default | 18.913s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_burst_delivered_time | default | 18.723s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_gif_sent_time | default | 13.249s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_burst_sent_time | default | 10.742s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_plain_text_delivered_time | default | 10.644s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_album_visible_time | default | 8.958s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_album_delivered_time | default | 7.230s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_burst_delivered_time | default | 7.101s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_burst_delivered_time | default | 6.675s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_plain_text_sent_time | default | 6.158s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 3 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_album_delivered_time | default | 6.080s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_album_sent_time | default | 5.956s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_collectibles_tab_first_open_time_wallet_load_alex | wallet_load_alex_user | 5.559s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 4 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_gif_delivered_time | default | 5.519s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_burst_sent_time | default | 5.156s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_gif_delivered_time | default | 5.113s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_gif_visible_time | default | 5.051s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 3 of last 5 builds -- consider a backlog ticket | — |
+| test_community_general_burst_visible_time | default | 4.954s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_album_sent_time | default | 4.844s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_burst_sent_time | default | 4.699s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_album_visible_time | default | 4.603s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_plain_text_delivered_time | default | 4.461s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_plain_text_delivered_time | default | 3.757s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_gif_sent_time | default | 3.749s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 3 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_plain_text_sent_time | default | 3.633s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_album_visible_time | default | 3.474s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_status_community_first_open_loading_time_member | user_data0-user_account0 | 3.396s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_group_chat_plain_text_sent_time | default | 3.076s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 4 of last 5 builds -- consider a backlog ticket | — |
+| test_status_community_second_open_loading_time_member | user_data0-user_account0 | 2.888s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_direct_chat_burst_visible_time | default | 2.812s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 3 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_send_first_open_time_wallet_load_alex | wallet_load_alex_user | 2.185s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_first_open_time_wallet_load_alex | wallet_load_alex_user | 1.936s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 4 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_collectibles_tab_first_open_time_wallet_load | wallet_load_user | 1.672s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_first_open_time_wallet_load | wallet_load_user | 1.656s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_send_first_open_time_wallet_load | wallet_load_user | 1.452s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_send_first_open_time_fresh | fresh_user | 1.356s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 5 of last 5 builds -- consider a backlog ticket | — |
+| test_wallet_assets_tab_first_open_time_fresh | fresh_user | 0.612s | `3f0297b` | 2026-12-09 01:43 | Slow (>1.0s) in 3 of last 5 builds -- consider a backlog ticket | [#21694](https://github.com/status-im/status-app/issues/21694) |

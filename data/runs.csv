@@ -83,3 +83,4 @@ nightly-518d92d76f-474,nightly,518d92d76f,2026-11-09T10:20:15,2026-11-09T10:20:1
 nightly-f4a17a0feb-475,nightly,f4a17a0feb,2026-11-10T05:50:11,2026-11-10T05:50:11|f4a17a0feb,master,status-app/systems/windows/x86_64/package,,,
 nightly-67ef2c419d-476,nightly,67ef2c419d,2026-11-10T12:19:55,2026-11-10T12:19:55|67ef2c419d,master,status-app/systems/windows/x86_64/package,,,
 nightly-db28946-20261208T013929,nightly,db28946,2026-12-08T01:39:29,2026-12-08T01:39:29|db28946,db28946bfd013ee6b9775ab6e5d58cf00c673b8b,Status-master-db28946-windows-x86_64.7z,,,
+nightly-3f0297b-20261209T014306,nightly,3f0297b,2026-12-09T01:43:06,2026-12-09T01:43:06|3f0297b,3f0297b456e47a0982b34c91760f04effa0eef20,Status-master-3f0297b-windows-x86_64.7z,,,
