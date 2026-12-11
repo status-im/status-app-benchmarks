@@ -132,6 +132,16 @@ unchanged — see the [repository README](../../README.md).
 
 ## Method changes
 
+- **2026-12-11 — the phone lanes measure the profile the app creates by itself.**
+  Since status-app `cbf5bf16` (2026-12-09) a first start on a fresh install opens the
+  app on a profile without a password ("zero onboarding"); there is no Welcome screen.
+  From this date every lane measures that profile. Earlier points used a profile created
+  through onboarding with a password. The new profile shows a "Set password" banner and
+  hides the full address of the user's own accounts. A new profile also opens on Messages,
+  not Wallet (status-app `dc7e8ba4`, 2026-12-05). No lane published between 2026-12-05
+  and this date. Readings before and after this date are not directly comparable. The
+  cutover is also recorded in [`data/android/method_changes.csv`](../../data/android/method_changes.csv).
+
 - **2026-10-02 — the scorecard reads no finer than the timer.**
   - Every row now comes from one build, named at the top of the card. A surface that
     build did not measure says "not measured on this build". It never shows a value

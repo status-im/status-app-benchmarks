@@ -1,0 +1,2 @@
+effective_from,devices,change,status_app_commit
+2026-12-11,all,"Lanes measure the zero-onboarding profile (created by the app, no password). Earlier rows used a profile created through onboarding with a password. Not directly comparable.",cbf5bf16

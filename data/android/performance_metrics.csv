@@ -2785,3 +2785,14 @@ aebcbe-n261204,2026-12-04T06:45:08,moto_g55_5G,test_android_resource_pss[status-
 aebcbe-n261204,2026-12-04T06:45:08,moto_g55_5G,test_android_resource_net[rx],passed,net_mb,MB,0.789,0.789,0.789,0.789,1,1,0.789
 aebcbe-n261204,2026-12-04T06:45:08,moto_g55_5G,test_android_resource_net[tx],passed,net_mb,MB,0.263,0.263,0.263,0.263,1,1,0.263
 aebcbe-n261204,2026-12-04T06:45:08,moto_g55_5G,test_android_resource_power[app],passed,power_mah,mAh,12.8,12.8,12.8,12.8,1,1,12.8
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_wallet_assets_response_time,passed,response_time,s,0.067,0.103,0.088,0.091,4,4,"0.103,0.067,0.088,0.094"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_messages_response_time,passed,response_time,s,0.051,0.07,0.06,0.059,4,4,"0.06,0.07,0.051,0.058"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_communities_response_time,passed,response_time,s,0.055,0.072,0.062,0.061,4,4,"0.072,0.065,0.057,0.055"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_wallet_send_response_time,passed,response_time,s,0.515,0.562,0.536,0.534,4,4,"0.515,0.562,0.542,0.525"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_wallet_history_response_time,passed,response_time,s,0.064,0.077,0.072,0.073,4,4,"0.074,0.073,0.077,0.064"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_wallet_response_time,passed,response_time,s,0.484,0.577,0.514,0.497,4,4,"0.577,0.495,0.499,0.484"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_market_response_time,passed,response_time,s,0.477,0.511,0.494,0.494,4,4,"0.477,0.493,0.495,0.511"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_wallet_collectibles_response_time,passed,response_time,s,0.072,0.093,0.082,0.082,4,4,"0.072,0.093,0.079,0.086"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_settings_response_time,passed,response_time,s,1.693,1.732,1.712,1.711,4,4,"1.732,1.693,1.71,1.712"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_wallet_buy_response_time,passed,response_time,s,0.073,0.09,0.08,0.079,4,4,"0.081,0.073,0.09,0.077"
+7329ca,2026-12-10T12:00:00,SM-A366B,test_android_wallet_swap_response_time,passed,response_time,s,0.534,0.563,0.542,0.536,4,4,"0.538,0.535,0.534,0.563"
