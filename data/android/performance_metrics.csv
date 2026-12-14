@@ -2864,3 +2864,14 @@ aebcbe-n261204,2026-12-04T06:45:08,moto_g55_5G,test_android_resource_power[app],
 41b148-n261214,2026-12-14T15:04:46,25028RN03Y,test_android_resource_net[rx],passed,net_mb,MB,0.791,0.791,0.791,0.791,1,1,0.791
 41b148-n261214,2026-12-14T15:04:46,25028RN03Y,test_android_resource_net[tx],passed,net_mb,MB,0.252,0.252,0.252,0.252,1,1,0.252
 41b148-n261214,2026-12-14T15:04:46,25028RN03Y,test_android_resource_power[app],passed,power_mah,mAh,33.7,33.7,33.7,33.7,1,1,33.7
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_wallet_response_time,passed,response_time,s,0.892,0.989,0.947,0.94,6,6,"0.892,0.989,0.937,0.985,0.941,0.939"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_wallet_buy_response_time,passed,response_time,s,0.57,0.59,0.581,0.583,6,6,"0.572,0.57,0.589,0.587,0.578,0.59"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_wallet_swap_response_time,passed,response_time,s,0.568,1.045,0.656,0.583,6,6,"0.568,0.572,1.045,0.593,0.593,0.568"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_settings_response_time,passed,response_time,s,0.739,1.798,1.574,1.726,6,6,"1.722,0.739,1.729,1.715,1.798,1.739"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_wallet_assets_response_time,passed,response_time,s,0.095,0.512,0.173,0.106,6,6,"0.106,0.107,0.095,0.512,0.118,0.1"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_wallet_collectibles_response_time,passed,response_time,s,0.101,0.108,0.104,0.102,6,6,"0.101,0.101,0.108,0.103,0.107,0.102"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_messages_response_time,passed,response_time,s,0.514,0.548,0.537,0.543,6,6,"0.546,0.54,0.528,0.547,0.514,0.548"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_wallet_send_response_time,passed,response_time,s,0.582,2.265,0.936,0.593,6,6,"0.592,0.998,2.265,0.582,0.586,0.593"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_wallet_history_response_time,passed,response_time,s,0.095,0.113,0.106,0.105,6,6,"0.105,0.104,0.111,0.106,0.113,0.095"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_communities_response_time,passed,response_time,s,0.516,1.905,0.757,0.532,6,6,"0.539,0.516,0.536,0.529,1.905,0.517"
+dcf062,2026-12-14T12:00:00,25028RN03Y,test_android_market_response_time,passed,response_time,s,0.485,0.56,0.526,0.53,6,6,"0.525,0.485,0.512,0.534,0.539,0.56"
