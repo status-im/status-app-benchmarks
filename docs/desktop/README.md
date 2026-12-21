@@ -12,4 +12,4 @@ Interactive dashboard: [docs/desktop/](https://status-im.github.io/status-app-be
 
 Windows e2e benchmark runner.
 
-**Host:** runnervm8z2it · **Windows:** Windows Server 2025 Datacenter 24H2 · **OS build:** 26100.34034 · **CPU:** AMD EPYC 9V74 80-Core Processor · **RAM:** 16 GB
+**Host:** runnervm8z2it · **Windows:** Windows Server 2025 Datacenter 24H2 · **OS build:** 26100.34034 · **CPU:** AMD EPYC 7763 64-Core Processor · **RAM:** 16 GB
