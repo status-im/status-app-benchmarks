@@ -11,7 +11,7 @@ Full CSV history: [`data/`](../../data/).
 
 > **Baseline note:** A full 2.38.0 (`5f66de`) re-baseline is not available — benchmark user profiles are incompatible with the 2.38.0 binary, and wallet tab tests now wait for tab content. Nightly trend continues; non-tab scenarios still compare to 2.38.0 where valid. When **2.39.0** ships, **2.38.2** becomes the new baseline — see [`BASELINE_2.39.md`](./BASELINE_2.39.md).
 
-**Last run** · Dec 30, 2026 · [`0270467`](https://github.com/status-im/status-app/commit/0270467db53538d0f06a050cc5c16955d81d7ac8)
+**Last run** · Dec 31, 2026 · [`8de980b`](https://github.com/status-im/status-app/commit/8de980b7ef5d393ea9949e0c8287550882560ea4)
 
 ## Send timing
 
@@ -19,18 +19,18 @@ Latest time until the message is **Visible** in the chat, **Sent** (one tick), a
 
 | Scenario | Visible | Sent | Delivered | Commit | Date |
 |----------|---------|------|-----------|--------|------|
-| 1000-character text in a 3-person group | 1.768s | 2.473s | 3.113s | 0270467 | 2026-12-30 |
-| a 5-image album in a 3-person group | 3.563s | 4.817s | 6.073s | 0270467 | 2026-12-30 |
-| a GIF in a 3-person group | 1.518s | 2.733s | 3.505s | 0270467 | 2026-12-30 |
-| 10 texts with 0.5s delay in a 3-person group | 1.508s | 2.752s | 3.599s | 0270467 | 2026-12-30 |
-| 1000-character text in a 1-on-1 chat | 1.439s | 2.597s | 3.360s | 0270467 | 2026-12-30 |
-| a 5-image album in a 1-on-1 chat | 2.945s | 4.116s | 5.400s | 0270467 | 2026-12-30 |
-| a GIF in a 1-on-1 chat | 1.458s | 2.245s | 3.095s | 0270467 | 2026-12-30 |
-| 10 texts with 0.5s delay in a 1-on-1 chat | 1.520s | 2.526s | 3.415s | 0270467 | 2026-12-30 |
-| 1000-character text in a community #general channel | 1.580s | 2.791s | 6.772s | 0270467 | 2026-12-30 |
-| a 5-image album in a community #general channel | 3.154s | 6.096s | 11.032s | 0270467 | 2026-12-30 |
-| a GIF in a community #general channel | 1.646s | 3.601s | 8.024s | 0270467 | 2026-12-30 |
-| 10 texts with 0.5s delay in a community #general channel | 1.991s | 3.758s | 9.340s | 0270467 | 2026-12-30 |
+| 1000-character text in a 3-person group | 1.647s | 2.957s | 3.632s | 8de980b | 2026-12-31 |
+| a 5-image album in a 3-person group | 3.140s | 4.908s | 6.181s | 8de980b | 2026-12-31 |
+| a GIF in a 3-person group | 1.581s | 2.780s | 3.570s | 8de980b | 2026-12-31 |
+| 10 texts with 0.5s delay in a 3-person group | 1.730s | 3.053s | 3.993s | 8de980b | 2026-12-31 |
+| 1000-character text in a 1-on-1 chat | 1.709s | 2.785s | 3.445s | 8de980b | 2026-12-31 |
+| a 5-image album in a 1-on-1 chat | 2.996s | 4.238s | 5.452s | 8de980b | 2026-12-31 |
+| a GIF in a 1-on-1 chat | 1.577s | 2.491s | 3.255s | 8de980b | 2026-12-31 |
+| 10 texts with 0.5s delay in a 1-on-1 chat | 1.746s | 2.779s | 3.704s | 8de980b | 2026-12-31 |
+| 1000-character text in a community #general channel | 1.879s | 3.247s | 8.166s | 8de980b | 2026-12-31 |
+| a 5-image album in a community #general channel | 3.542s | 6.987s | 13.212s | 8de980b | 2026-12-31 |
+| a GIF in a community #general channel | 2.051s | 4.413s | 10.000s | 8de980b | 2026-12-31 |
+| 10 texts with 0.5s delay in a community #general channel | 2.392s | 4.481s | 11.141s | 8de980b | 2026-12-31 |
 
 ## Scenario summary
 
@@ -42,95 +42,95 @@ Reference parity (where shown) means the latest value is within ±15% of 2.38.0.
 
 | User profile | Area | Scenario | Load time / Speed | vs 2.38.0 | CPU | RAM | Measured |
 |--------------|------|----------|-------------------|-----------|-----|-----|----------|
-| New user profile | Wallet | Time to open Wallet for the first time after login | 3.155s · Slow | +2.783s slower | 34.0% | 533.6 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen Wallet in the same session | 0.642s · Ok | +0.263s slower | 53.4% | 511.2 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open a Wallet account for the first time in the session | 0.620s · Ok | +0.463s slower | 47.4% | 620.2 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open the Add account modal for the first time in the session | 0.675s · Ok | parity | 43.3% | 519.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen the Add account modal in the same session | 0.665s · Ok | +0.251s slower | 53.5% | 517.2 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open the Receive modal for the first time in the session | 0.876s · Ok | +0.405s slower | 42.8% | 512.9 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen the Receive modal in the same session | 0.510s · Ok | +0.208s slower | 56.1% | 525.0 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open the Send modal for the first time in the session | 2.111s · Slow | +1.223s slower | 32.5% | 540.0 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen the Send modal in the same session | 0.677s · Ok | +0.179s slower | 57.5% | 541.7 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open the Swap modal for the first time in the session | 0.630s · Ok | -0.929s faster | 31.8% | 524.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen the Swap modal in the same session | 0.665s · Ok | +0.097s slower | 51.1% | 621.0 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open the Assets tab for the first time in the session | 0.996s · Near ok | no baseline | 33.4% | 509.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen the Assets tab in the same session | 0.670s · Ok | no baseline | 47.7% | 514.9 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open the Collectibles tab for the first time in the session | 0.787s · Ok | no baseline | 57.8% | 622.5 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen the Collectibles tab in the same session | 0.543s · Ok | no baseline | 49.9% | 626.3 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to open the History tab for the first time in the session | 0.632s · Ok | no baseline | 57.9% | 545.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Wallet | Time to reopen the History tab in the same session | 0.522s · Ok | no baseline | 76.4% | 549.3 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending 1000-character text in a 3-person group | 1.768s · Slow | no baseline | 31.5% | 664.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending 1000-character text in a 3-person group | 2.473s · Slow | no baseline | 20.1% | 664.3 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending 1000-character text in a 3-person group | 3.113s · Slow | no baseline | 17.6% | 664.3 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending a 5-image album in a 3-person group | 3.563s · Slow | no baseline | 30.6% | 651.3 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending a 5-image album in a 3-person group | 4.817s · Slow | no baseline | 18.0% | 608.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending a 5-image album in a 3-person group | 6.073s · Slow | no baseline | 15.6% | 606.0 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending a GIF in a 3-person group | 1.518s · Slow | no baseline | 26.4% | 606.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending a GIF in a 3-person group | 2.733s · Slow | no baseline | 21.2% | 606.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending a GIF in a 3-person group | 3.505s · Slow | no baseline | 19.2% | 606.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending 10 texts with 0.5s delay in a 3-person group | 1.508s · Slow | no baseline | 39.1% | 590.9 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending 10 texts with 0.5s delay in a 3-person group | 2.752s · Slow | no baseline | 22.9% | 588.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending 10 texts with 0.5s delay in a 3-person group | 3.599s · Slow | no baseline | 21.1% | 587.9 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending 1000-character text in a 1-on-1 chat | 1.439s · Slow | no baseline | 41.1% | 557.7 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending 1000-character text in a 1-on-1 chat | 2.597s · Slow | no baseline | 19.1% | 553.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending 1000-character text in a 1-on-1 chat | 3.360s · Slow | no baseline | 20.1% | 553.8 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending a 5-image album in a 1-on-1 chat | 2.945s · Slow | no baseline | 33.8% | 546.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending a 5-image album in a 1-on-1 chat | 4.116s · Slow | no baseline | 17.4% | 548.7 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending a 5-image album in a 1-on-1 chat | 5.400s · Slow | no baseline | 18.5% | 548.7 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending a GIF in a 1-on-1 chat | 1.458s · Slow | no baseline | 26.0% | 550.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending a GIF in a 1-on-1 chat | 2.245s · Slow | no baseline | 17.8% | 550.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending a GIF in a 1-on-1 chat | 3.095s · Slow | no baseline | 20.0% | 550.1 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Visible after sending 10 texts with 0.5s delay in a 1-on-1 chat | 1.520s · Slow | no baseline | 37.4% | 528.4 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Sent after sending 10 texts with 0.5s delay in a 1-on-1 chat | 2.526s · Slow | no baseline | 20.9% | 526.9 MB | 0270467<br>2026-12-30 |
-| New user profile | Messenger | Time to Delivered after sending 10 texts with 0.5s delay in a 1-on-1 chat | 3.415s · Slow | no baseline | 21.6% | 527.0 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Visible after sending 1000-character text in a community #general channel | 1.580s · Slow | no baseline | 47.0% | 589.4 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Sent after sending 1000-character text in a community #general channel | 2.791s · Slow | no baseline | 20.6% | 589.5 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Delivered after sending 1000-character text in a community #general channel | 6.772s · Slow | no baseline | 16.3% | 590.5 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Visible after sending a 5-image album in a community #general channel | 3.154s · Slow | no baseline | 30.2% | 612.6 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Sent after sending a 5-image album in a community #general channel | 6.096s · Slow | no baseline | 22.3% | 614.0 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Delivered after sending a 5-image album in a community #general channel | 11.032s · Slow | no baseline | 21.2% | 615.2 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Visible after sending a GIF in a community #general channel | 1.646s · Slow | no baseline | 27.2% | 604.9 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Sent after sending a GIF in a community #general channel | 3.601s · Slow | no baseline | 22.8% | 599.6 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Delivered after sending a GIF in a community #general channel | 8.024s · Slow | no baseline | 20.5% | 600.0 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Visible after sending 10 texts with 0.5s delay in a community #general channel | 1.991s · Slow | no baseline | 33.3% | 530.7 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Sent after sending 10 texts with 0.5s delay in a community #general channel | 3.758s · Slow | no baseline | 22.2% | 527.3 MB | 0270467<br>2026-12-30 |
-| New user profile | Communities | Time to Delivered after sending 10 texts with 0.5s delay in a community #general channel | 9.340s · Slow | no baseline | 21.9% | 518.5 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open Wallet for the first time after login | 3.297s · Slow | +2.813s slower | 43.0% | 466.3 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen Wallet in the same session | 0.702s · Ok | +0.122s slower | 57.6% | 496.9 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open a Wallet account for the first time in the session | 0.683s · Ok | +0.281s slower | 53.0% | 485.1 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open the Add account modal for the first time in the session | 0.709s · Ok | parity | 47.4% | 488.7 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Add account modal in the same session | 0.743s · Ok | +0.278s slower | 61.6% | 482.6 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open the Receive modal for the first time in the session | 0.716s · Ok | -0.206s faster | 50.1% | 481.8 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Receive modal in the same session | 0.541s · Ok | +0.178s slower | 57.3% | 480.5 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open the Send modal for the first time in the session | 2.227s · Slow | +0.437s slower | 37.8% | 495.0 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Send modal in the same session | 0.668s · Ok | parity | 57.3% | 486.9 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open the Swap modal for the first time in the session | 0.593s · Ok | -0.774s faster | 50.8% | 472.4 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Swap modal in the same session | 0.617s · Ok | +0.085s slower | 62.3% | 590.8 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open the Assets tab for the first time in the session | 0.660s · Ok | no baseline | 49.9% | 475.2 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Assets tab in the same session | 1.370s · Slow | no baseline | 45.6% | 522.3 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open the Collectibles tab for the first time in the session | 1.665s · Slow | no baseline | 72.5% | 541.9 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Collectibles tab in the same session | 0.778s · Ok | no baseline | 49.6% | 536.2 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to open the History tab for the first time in the session | 0.886s · Ok | no baseline | 59.0% | 496.0 MB | 0270467<br>2026-12-30 |
-| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the History tab in the same session | 0.684s · Ok | no baseline | 68.9% | 513.1 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open Wallet for the first time after login | 3.244s · Slow | +3.019s slower | 44.9% | 499.0 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen Wallet in the same session | 0.685s · Ok | +0.102s slower | 61.7% | 515.4 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open a Wallet account for the first time in the session | 1.436s · Slow | +1.089s slower | 83.8% | 475.0 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open the Add account modal for the first time in the session | 1.281s · Slow | +0.472s slower | 74.8% | 500.6 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen the Add account modal in the same session | 0.794s · Ok | +0.359s slower | 63.2% | 513.2 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open the Receive modal for the first time in the session | 1.092s · Slow | parity | 68.9% | 512.8 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen the Receive modal in the same session | 0.589s · Ok | +0.261s slower | 63.4% | 509.6 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open the Send modal for the first time in the session | 3.288s · Slow | +1.518s slower | 61.8% | 516.9 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen the Send modal in the same session | 0.894s · Ok | +0.231s slower | 56.1% | 509.0 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open the Swap modal for the first time in the session | 1.564s · Slow | +0.266s slower | 82.2% | 520.4 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen the Swap modal in the same session | 0.894s · Ok | +0.380s slower | 81.2% | 614.3 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open the Assets tab for the first time in the session | 1.707s · Slow | no baseline | 81.3% | 553.5 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen the Assets tab in the same session | 2.557s · Slow | no baseline | 66.7% | 625.8 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open the Collectibles tab for the first time in the session | 3.940s · Slow | no baseline | 84.5% | 582.5 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen the Collectibles tab in the same session | 1.730s · Slow | no baseline | 56.0% | 603.8 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to open the History tab for the first time in the session | 1.281s · Slow | no baseline | 80.7% | 520.6 MB | 0270467<br>2026-12-30 |
-| Returning user (heavy account from Alex) | Wallet | Time to reopen the History tab in the same session | 0.715s · Ok | no baseline | 66.5% | 523.6 MB | 0270467<br>2026-12-30 |
-| Returning user (Status community member) | Communities | Time to open Status community for the first time after login | 4.316s · Slow | parity | 63.7% | 522.9 MB | 0270467<br>2026-12-30 |
-| Returning user (Status community member) | Communities | Time to reopen Status community in the same session | 2.692s · Slow | +0.590s slower | 34.3% | 539.5 MB | 0270467<br>2026-12-30 |
+| New user profile | Wallet | Time to open Wallet for the first time after login | 1.744s · Slow | +1.372s slower | 51.1% | 587.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen Wallet in the same session | 0.728s · Ok | +0.349s slower | 57.7% | 514.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open a Wallet account for the first time in the session | 0.725s · Ok | +0.568s slower | 48.9% | 546.9 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open the Add account modal for the first time in the session | 0.860s · Ok | +0.249s slower | 50.5% | 510.7 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen the Add account modal in the same session | 0.849s · Ok | +0.435s slower | 55.1% | 520.5 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open the Receive modal for the first time in the session | 0.803s · Ok | +0.332s slower | 41.8% | 503.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen the Receive modal in the same session | 0.667s · Ok | +0.365s slower | 61.6% | 513.0 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open the Send modal for the first time in the session | 1.432s · Slow | +0.544s slower | 34.3% | 585.7 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen the Send modal in the same session | 0.780s · Ok | +0.282s slower | 57.2% | 589.6 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open the Swap modal for the first time in the session | 0.613s · Ok | -0.946s faster | 36.7% | 512.4 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen the Swap modal in the same session | 0.668s · Ok | +0.100s slower | 61.8% | 623.4 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open the Assets tab for the first time in the session | 0.640s · Ok | no baseline | 24.0% | 568.9 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen the Assets tab in the same session | 0.923s · Near ok | no baseline | 53.0% | 532.4 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open the Collectibles tab for the first time in the session | 0.934s · Near ok | no baseline | 70.4% | 638.7 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen the Collectibles tab in the same session | 0.669s · Ok | no baseline | 44.6% | 642.3 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to open the History tab for the first time in the session | 0.875s · Ok | no baseline | 67.4% | 578.8 MB | 8de980b<br>2026-12-31 |
+| New user profile | Wallet | Time to reopen the History tab in the same session | 0.673s · Ok | no baseline | 60.9% | 559.4 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending 1000-character text in a 3-person group | 1.647s · Slow | no baseline | 35.3% | 645.5 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending 1000-character text in a 3-person group | 2.957s · Slow | no baseline | 22.5% | 626.4 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending 1000-character text in a 3-person group | 3.632s · Slow | no baseline | 26.5% | 610.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending a 5-image album in a 3-person group | 3.140s · Slow | no baseline | 38.1% | 580.5 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending a 5-image album in a 3-person group | 4.908s · Slow | no baseline | 23.8% | 585.5 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending a 5-image album in a 3-person group | 6.181s · Slow | no baseline | 22.1% | 587.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending a GIF in a 3-person group | 1.581s · Slow | no baseline | 30.0% | 587.3 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending a GIF in a 3-person group | 2.780s · Slow | no baseline | 22.3% | 587.3 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending a GIF in a 3-person group | 3.570s · Slow | no baseline | 18.9% | 587.3 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending 10 texts with 0.5s delay in a 3-person group | 1.730s · Slow | no baseline | 40.5% | 560.8 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending 10 texts with 0.5s delay in a 3-person group | 3.053s · Slow | no baseline | 23.9% | 559.6 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending 10 texts with 0.5s delay in a 3-person group | 3.993s · Slow | no baseline | 22.8% | 557.3 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending 1000-character text in a 1-on-1 chat | 1.709s · Slow | no baseline | 40.6% | 635.0 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending 1000-character text in a 1-on-1 chat | 2.785s · Slow | no baseline | 24.9% | 617.4 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending 1000-character text in a 1-on-1 chat | 3.445s · Slow | no baseline | 17.5% | 603.3 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending a 5-image album in a 1-on-1 chat | 2.996s · Slow | no baseline | 33.5% | 555.6 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending a 5-image album in a 1-on-1 chat | 4.238s · Slow | no baseline | 19.8% | 542.8 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending a 5-image album in a 1-on-1 chat | 5.452s · Slow | no baseline | 19.2% | 538.8 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending a GIF in a 1-on-1 chat | 1.577s · Slow | no baseline | 28.1% | 539.6 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending a GIF in a 1-on-1 chat | 2.491s · Slow | no baseline | 26.3% | 540.1 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending a GIF in a 1-on-1 chat | 3.255s · Slow | no baseline | 21.4% | 540.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Visible after sending 10 texts with 0.5s delay in a 1-on-1 chat | 1.746s · Slow | no baseline | 40.3% | 529.9 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Sent after sending 10 texts with 0.5s delay in a 1-on-1 chat | 2.779s · Slow | no baseline | 22.0% | 529.1 MB | 8de980b<br>2026-12-31 |
+| New user profile | Messenger | Time to Delivered after sending 10 texts with 0.5s delay in a 1-on-1 chat | 3.704s · Slow | no baseline | 22.5% | 529.1 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Visible after sending 1000-character text in a community #general channel | 1.879s · Slow | no baseline | 41.8% | 590.0 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Sent after sending 1000-character text in a community #general channel | 3.247s · Slow | no baseline | 23.4% | 590.0 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Delivered after sending 1000-character text in a community #general channel | 8.166s · Slow | no baseline | 21.1% | 591.1 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Visible after sending a 5-image album in a community #general channel | 3.542s · Slow | no baseline | 34.0% | 610.8 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Sent after sending a 5-image album in a community #general channel | 6.987s · Slow | no baseline | 22.3% | 609.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Delivered after sending a 5-image album in a community #general channel | 13.212s · Slow | no baseline | 21.9% | 610.9 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Visible after sending a GIF in a community #general channel | 2.051s · Slow | no baseline | 29.0% | 598.2 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Sent after sending a GIF in a community #general channel | 4.413s · Slow | no baseline | 25.2% | 592.8 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Delivered after sending a GIF in a community #general channel | 10.000s · Slow | no baseline | 26.0% | 582.3 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Visible after sending 10 texts with 0.5s delay in a community #general channel | 2.392s · Slow | no baseline | 33.9% | 498.4 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Sent after sending 10 texts with 0.5s delay in a community #general channel | 4.481s · Slow | no baseline | 23.8% | 494.7 MB | 8de980b<br>2026-12-31 |
+| New user profile | Communities | Time to Delivered after sending 10 texts with 0.5s delay in a community #general channel | 11.141s · Slow | no baseline | 24.2% | 481.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open Wallet for the first time after login | 1.685s · Slow | +1.201s slower | 50.4% | 453.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen Wallet in the same session | 0.784s · Ok | +0.204s slower | 63.8% | 489.1 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open a Wallet account for the first time in the session | 0.731s · Ok | +0.329s slower | 51.8% | 489.9 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open the Add account modal for the first time in the session | 0.847s · Ok | parity | 52.2% | 473.4 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Add account modal in the same session | 0.932s · Near ok | +0.467s slower | 67.0% | 497.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open the Receive modal for the first time in the session | 0.728s · Ok | -0.194s faster | 56.1% | 484.4 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Receive modal in the same session | 0.727s · Ok | +0.364s slower | 61.5% | 501.1 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open the Send modal for the first time in the session | 1.538s · Slow | parity | 48.4% | 480.4 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Send modal in the same session | 0.851s · Ok | +0.170s slower | 64.0% | 494.9 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open the Swap modal for the first time in the session | 0.863s · Ok | -0.504s faster | 65.9% | 454.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Swap modal in the same session | 0.676s · Ok | +0.144s slower | 65.2% | 570.0 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open the Assets tab for the first time in the session | 0.576s · Ok | no baseline | 26.5% | 454.6 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Assets tab in the same session | 1.666s · Slow | no baseline | 47.2% | 513.2 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open the Collectibles tab for the first time in the session | 1.920s · Slow | no baseline | 73.1% | 523.9 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the Collectibles tab in the same session | 1.017s · Slow | no baseline | 48.1% | 535.2 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to open the History tab for the first time in the session | 0.919s · Near ok | no baseline | 76.2% | 510.7 MB | 8de980b<br>2026-12-31 |
+| Returning user (semi-heavy wallet account) | Wallet | Time to reopen the History tab in the same session | 0.827s · Ok | no baseline | 62.5% | 534.1 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open Wallet for the first time after login | 2.173s · Slow | +1.948s slower | 75.0% | 536.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen Wallet in the same session | 0.815s · Ok | +0.232s slower | 66.3% | 518.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open a Wallet account for the first time in the session | 1.613s · Slow | +1.266s slower | 88.9% | 510.1 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open the Add account modal for the first time in the session | 1.765s · Slow | +0.956s slower | 86.4% | 496.7 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen the Add account modal in the same session | 1.147s · Slow | +0.712s slower | 69.8% | 528.0 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open the Receive modal for the first time in the session | 1.535s · Slow | +0.585s slower | 79.6% | 512.9 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen the Receive modal in the same session | 0.745s · Ok | +0.417s slower | 67.4% | 480.0 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open the Send modal for the first time in the session | 2.151s · Slow | +0.381s slower | 64.6% | 517.0 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen the Send modal in the same session | 0.987s · Near ok | +0.324s slower | 61.2% | 506.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open the Swap modal for the first time in the session | 0.953s · Near ok | -0.345s faster | 90.8% | 500.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen the Swap modal in the same session | 1.243s · Slow | +0.729s slower | 82.9% | 604.4 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open the Assets tab for the first time in the session | 2.381s · Slow | no baseline | 90.9% | 545.0 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen the Assets tab in the same session | 2.421s · Slow | no baseline | 68.9% | 608.9 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open the Collectibles tab for the first time in the session | 6.378s · Slow | no baseline | 89.9% | 580.8 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen the Collectibles tab in the same session | 2.681s · Slow | no baseline | 47.9% | 608.7 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to open the History tab for the first time in the session | 1.140s · Slow | no baseline | 87.5% | 502.4 MB | 8de980b<br>2026-12-31 |
+| Returning user (heavy account from Alex) | Wallet | Time to reopen the History tab in the same session | 0.999s · Near ok | no baseline | 77.8% | 516.0 MB | 8de980b<br>2026-12-31 |
+| Returning user (Status community member) | Communities | Time to open Status community for the first time after login | 4.174s · Slow | parity | 64.0% | 520.6 MB | 8de980b<br>2026-12-31 |
+| Returning user (Status community member) | Communities | Time to reopen Status community in the same session | 3.318s · Slow | +1.216s slower | 34.9% | 545.8 MB | 8de980b<br>2026-12-31 |
 
 ## New user profile
 
